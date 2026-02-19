@@ -1,8 +1,8 @@
 \documentclass[letterpaper,12pt]{article}
 
-\usepackage{fontawesome}
+\usepackage{fontawesome7}
 \usepackage{latexsym}
-\usepackage[empty]{fullpage}
+% \usepackage[empty]{fullpage}
 \usepackage{titlesec}
 \usepackage{marvosym}
 \usepackage[usenames,dvipsnames]{color}
@@ -19,6 +19,7 @@
 \fancyfoot{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{5pt}
 
 % Adjust margins
 % \addtolength{\oddsidemargin}{-0.5in}
@@ -52,7 +53,7 @@
 \newcommand{\resumeSubheading}[4]{
   \vspace{-1pt}
 \item
-  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+  \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
     \textbf{#1} & #2 \\
     \textit{\small#3} & \textit{\small #4} \\
   \end{tabular*}\vspace{-5pt}
@@ -66,7 +67,7 @@
 }
 
 \newcommand{\resumeSubSubheading}[2]{
-  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+  \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
     \textit{\small#1} & \textit{\small #2} \\
   \end{tabular*}\vspace{-5pt}
 }
@@ -87,10 +88,10 @@
 \newcommand{\resumeDualDegree}[5]{
   \vspace{-1pt}
 \item
-  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+  \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
     \textbf{#1} & #2 \\
     \textit{\small#3} & \textit{\small #4} \\
-    \textit{\small M.S., Computer Science} & \textit{\small Feb 2021 -- June 2024} \\
+    \textit{\small M.S., Computer Science} & \textit{\small June 2024} \\
   \end{tabular*}\vspace{-5pt}
 }
 
@@ -120,11 +121,11 @@
 \resumeSubHeadingListStart
 \resumeDualDegree
 {University of Wisconsin--Madison}{Madison, WI}
-{Ph.D., Industrial Engineering, Optimization Track}{Sep 2019 -- Aug 2025}
+{Ph.D., Industrial Engineering, Optimization Track}{Aug 2025}
 {}
 \resumeSubheading
 {University of Science and Technology of China}{Hefei, China}
-{B.S., Mathematics and Applied Mathematics \emph{(Outstanding Graduate)}}{Aug 2015 -- June 2019}
+{B.S., Mathematics and Applied Mathematics \emph{(Outstanding Graduate)}}{June 2019}
 \resumeSubHeadingListEnd
 
 %-----------EXPERIENCE-----------------
@@ -132,20 +133,13 @@
 \resumeSubHeadingListStart
 
 % --------Multiple Positions Heading------------
-%    \resumeSubSubheading
-%     {Software Engineer I}{Oct 2014 - Sep 2016}
-%     \resumeItemListStart
-%        \resumeItem{Apache Beam}
-%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
-%     \resumeItemListEnd
-%    \resumeSubHeadingListEnd
-%-------------------------------------------
 
 \resumeSubheading {Applied Scientist, Amazon}{Seattle, WA}
 {Team: \textup{\textbf{Customer Services}}}{Aug 2025 -- Present}
 \resumeItemListStart
 % \vspace{0.5em}
 \resumeItem{Infrastructure Modernization}{Owned the full migration of model pipelines. Established rigorous engineering standards by implementing integration testing and linting to ensure production stability.}
+\resumeItem{Automated Defect Root Cause Classification}{Combined LLM-based classification with time-series ML models to improve detection of a key defect category by 5$\times$. Led experimentation, benchmarking, and stakeholder communication to drive productionization.}
 % \resumeItem{Developing automated root cause identification models for customer service issues to improve resolution efficiency and customer satisfaction.}{
 
 % }
@@ -155,25 +149,13 @@
 \resumeSubheading {Research Scientist Intern, Meta}{Menlo Park, CA}
 {Team: \textup{\textbf{Meta AI Research (FAIR) -- Reality Labs}}}{Sep 2022 -- Jan 2023}
 \resumeItemListStart
-\resumeItem{Adaptive Training for Transformer-based Models}{
-  \begin{itemize}
-    \item Developed \textit{adaptive training} algorithms and engineered gradient statistics analysis framework.
-    \item Achieved baseline performance with reduced computation, improving training efficiency for transformer-based models.
-    \item Contributed to Meta's FairScale library, resolving critical gradient accumulation issues.
-  \end{itemize}
-}
+\resumeItem{Adaptive Training for Transformer-based Models}{Developed adaptive training algorithms and a gradient statistics framework, improving transformer training efficiency. Contributed to Meta's FairScale library by resolving critical gradient accumulation issues.}
 \resumeItemListEnd
 
 \resumeSubheading {Applied Scientist Intern, Amazon}{Seattle, WA}
 {Team: \textup{\textbf{Delivery Experience (DEX) -- AI}}}{May 2021 -- Aug 2021}
 \resumeItemListStart
-\resumeItem{Mining Inconsistency Issues using Semantic Search Model}{
-  \begin{itemize}
-    \item Implemented semantic search models for detecting customer experience inconsistencies.
-    \item Enhanced search accuracy through \textit{fine-tuning} using TensorFlow.
-    \item Identified and escalated critical inconsistency issues to the corresponding teams.
-  \end{itemize}
-}
+\resumeItem{Semantic Search for Inconsistency Mining}{Built and fine-tuned semantic search models (TensorFlow) to detect and escalate critical customer experience inconsistencies.}
 \resumeItemListEnd
 
 % \resumeSubheading
@@ -187,58 +169,19 @@
 \resumeSubHeadingListEnd
 
 \section{Research Experience}
-\textit{Advisor:} \textup{\textbf{Prof. Stephen Wright}} (All projects below are in collaboration with Prof. Wright)
+\textit{Advisor:} \textup{\textbf{Prof. Stephen Wright}}
 
-Summary: design and analysis of optimization algorithms for machine learning applications.
+Summary: Design and analysis of optimization algorithms for machine learning applications.
 
 \resumeSubHeadingListStart
-
-\resumeSubheadingTitleOnly{Optimal Rates for Robust Stochastic Convex Optimization\\
-{\normalfont \textit{Collaborator:}} Andrew Lowy, Xingyu Zhou}
-\begin{itemize}
-  \item Developed novel stochastic convex optimization algorithms with robustness guarantees.
-  \item Achieved first \textit{optimal-rate} results for robust stochastic convex optimization.
-  \item Significantly improved sample complexity and relaxed strict requirements over existing algorithms, broadening their applicability.
-\end{itemize}
-
-\resumeSubheadingTitleOnly{Private Federated Learning \\
-{\normalfont \textit{Collaborator:}} Andrew Lowy, Xingyu Zhou}
-\begin{itemize}
-  \item Designed \textit{novel federated learning algorithm} with privacy guarantees for heterogeneous data.
-  \item Achieved \textit{optimal} population excess risk bounds, surpassing previous state-of-the-art methods.
-  \item Significantly improved the communication and gradient complexity over SOTA algorithms.
-\end{itemize}
-
-\resumeSubheadingTitleOnly{Differentially Private Optimization}
-\begin{itemize}
-  \item Innovated differentially private algorithms for finding approximate second-order stationary points.
-  \item Implemented adaptive line search and mini-batching strategies to enhance practical performance.
-  \item Developed PyTorch implementation demonstrating empirical effectiveness through experiments.
-\end{itemize}
-
-% \resumeSubheadingTitleOnly{Neural Collapse and Loss Function Design \\ {\normalfont \textit{Collaborator:}} Yiqiao Zhong}
-%   \begin{itemize}
-%     \item Conducted extensive experiments to examine the impact of diverse loss functions on the neural collapse phenomenon.
-%     % \item Investigated the convergence behavior of different loss functions.
-%     \item Characterized and analyzed the convergence behavior for the cross entropy loss function with label smoothing, for linearly separable data.
-%   \end{itemize}
-
-\resumeSubheadingTitleOnly{Optimization Methods for Probabilistic Soft Logic \\
-{\normalfont \textit{Collaborator:}} Charles Dickens, Connor Pryor, Lise Getoor}
-\begin{itemize}
-  \item Implemented and tested HOGWILD! and Frank-Wolfe methods for PSL framework using Java.
-  \item Executed inference experiments on real-world datasets, validating the practicality of these methods.
-  \item Proved theoretical guarantees for the proposed bilevel formulation of PSL.
-\end{itemize}
-
-% \resumeSubheadingTitleOnly{Parameter Learning with Derivative-Free Optimization (DFO) Methods}
-% \begin{itemize}
-%   \item Implemented the parameter learning procedure for Lorenz96 model using DFO methods in Python
-%   \item Performed optimization with inexact function values using interpolation and Bayesian methods
-% \end{itemize}
-
-% \resumeItem{Subseasonal Climate Forecasting}
-% {Improved the parameter estimation with ensembles. Investigated the sensitivity of the dynamic systems. Implemented model reduction methods in Python.}
+\resumeSubItem{Robust Stochastic Convex Optimization}
+{Developed novel algorithms with robustness guarantees, achieving the first optimal-rate results and significantly improving sample complexity over existing methods.}
+\resumeSubItem{Private Federated Learning}
+{Designed a communication-efficient federated learning algorithm with privacy guarantees for heterogeneous data, achieving optimal population excess risk bounds that surpass previous state-of-the-art methods.}
+\resumeSubItem{Differentially Private Optimization}
+{Innovated differentially private algorithms for finding approximate second-order stationary points, implementing adaptive line search and mini-batching strategies in PyTorch to demonstrate empirical effectiveness.}
+\resumeSubItem{Optimization Methods for Probabilistic Soft Logic}
+{Implemented and tested HOGWILD! and Frank-Wolfe methods for the PSL framework in Java, executing inference experiments on real-world datasets and proving theoretical guarantees for a novel bilevel formulation.}
 \resumeSubHeadingListEnd
 
 %-----------PROJECTS-----------------
@@ -259,7 +202,7 @@ Summary: design and analysis of optimization algorithms for machine learning app
 \resumeSubItem{Frameworks}{PyTorch, TensorFlow, JAX, Pandas, NumPy, SciPy}
 \vspace{2pt}
 \resumeSubItem{Interests}{Music, guitar, hiking, learning languages, reading, technology trends.}
-\resumeSubItem{Human Languages}{Chinese (native), English (fluent), French (intermediate B2\textbackslash C1), Spanish (basic).}
+\resumeSubItem{Human Languages}{Chinese (native), English (fluent), French (intermediate B2/C1), Spanish (basic).}
 \resumeSubHeadingListEnd
 
 % --------PUBLICATIONS------------

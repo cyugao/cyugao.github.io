@@ -1,0 +1,6 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "pdflatex": true,
+        "/Library/TeX/texbin/pdflatex": true
+    }
+}
