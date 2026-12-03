@@ -1,0 +1,42 @@
+- title: "Optimal Rates for Robust Stochastic Convex Optimization"
+  venue: FORC
+  year: 2025
+  url: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FORC.2025.9
+  authors: [Changyu Gao, Andrew Lowy, Xingyu Zhou, Stephen J. Wright]
+  summary: "We derived optimal error rates, up to logarithmic factors, for learning when a fraction of training examples is corrupted."
+  first_author: true
+  featured: true
+
+- title: "Private Heterogeneous Federated Learning Without a Trusted Server Revisited: Error-Optimal and Communication-Efficient Algorithms for Convex Losses"
+  venue: ICML
+  year: 2024
+  url: https://proceedings.mlr.press/v235/gao24i.html
+  authors: [Changyu Gao, Andrew Lowy, Xingyu Zhou, Stephen J. Wright]
+  summary: "We developed privacy-preserving algorithms that communicate less across clients with different data distributions while attaining optimal error rates."
+  first_author: true
+  featured: true
+  award: "Poster Award, Midwest Machine Learning Symposium 2024"
+
+- title: "Convex and Bilevel Optimization for Neural-Symbolic Inference and Learning"
+  venue: ICML
+  year: 2024
+  url: https://proceedings.mlr.press/v235/dickens24a.html
+  authors: [Charles Andrew Dickens, Changyu Gao, Connor Pryor, Stephen J. Wright, Lise Getoor]
+  summary: "We developed optimization methods that speed up inference and gradient-based learning in models that combine neural networks with logical rules."
+  featured: true
+
+- title: "A Mathematical Framework and a Suite of Learning Techniques for Neural-Symbolic Systems"
+  venue: arXiv
+  year: 2024
+  url: https://arxiv.org/abs/2407.09693
+  authors: [Charles Dickens, Connor Pryor, Changyu Gao, Alon Albalak, Eriq Augustine, William Wang, Stephen J. Wright, Lise Getoor]
+  summary: "We used energy-based models to unify several neural-symbolic modeling patterns and derive learning methods for them."
+
+- title: "Differentially Private Optimization for Smooth Nonconvex ERM"
+  venue: arXiv
+  year: 2023
+  url: https://arxiv.org/abs/2302.04972
+  authors: [Changyu Gao, Stephen J. Wright]
+  summary: "We developed differentially private algorithms for finding approximate second-order stationary points in nonconvex optimization."
+  first_author: true
+  poster: /files/DPOPT_tpdp_poster.pdf

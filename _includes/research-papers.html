@@ -1,0 +1,25 @@
+<ul class="paper-list">
+  {% for paper in include.papers %}
+    <li class="paper">
+      <div class="paper__meta">
+        <span class="paper__venue">{{ paper.venue }} {{ paper.year }}</span>
+        {% if paper.first_author %}
+          <span class="paper__authorship">First author</span>
+        {% endif %}
+      </div>
+      <div class="paper__details">
+        <{{ include.heading }}><a href="{{ paper.url }}">{{ paper.title | escape }}</a></{{ include.heading }}>
+        {% if include.show_authors %}
+          <p class="paper__authors">{{ paper.authors | join: ', ' | escape }}</p>
+        {% endif %}
+        <p>{{ paper.summary | escape }}</p>
+        {% if paper.award or paper.poster %}
+          <p class="paper__extra">
+            {% if paper.award %}{{ paper.award | escape }}{% endif %}
+            {% if paper.poster %}<a href="{{ paper.poster | relative_url }}">TPDP poster (PDF)</a>{% endif %}
+          </p>
+        {% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>

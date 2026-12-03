@@ -1,227 +1,123 @@
-\documentclass[letterpaper,12pt]{article}
+\documentclass[11pt,letterpaper]{article}
 
-\usepackage{fontawesome7}
-\usepackage{latexsym}
-% \usepackage[empty]{fullpage}
-\usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
-\usepackage{enumitem}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[hmargin=0.68in,vmargin=0.68in]{geometry}
+\usepackage{xcolor}
 \usepackage[hidelinks]{hyperref}
-\usepackage{fancyhdr}
-\usepackage[english]{babel}
-\usepackage{tabularx}
-\usepackage{hyperref}
 
-\pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
-\fancyfoot{}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
-\setlength{\footskip}{5pt}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\hypersetup{
+  pdftitle={Changyu Gao | Resume},
+  pdfauthor={Changyu Gao},
+  pdfsubject={LLM Post-Training and Evaluation},
+  pdflang={en-US}
+}
 
-% Adjust margins
-% \addtolength{\oddsidemargin}{-0.5in}
-% \addtolength{\evensidemargin}{-0.5in}
-% \addtolength{\textwidth}{1in}
-% \addtolength{\topmargin}{-.3in}
-% \addtolength{\textheight}{1.0in}
-% \usepackage[left=0.5in,top=0.6in,right=0.5in,bottom=0.6in]{geometry}
-\usepackage[left=0.5in,top=1in,right=0.5in,bottom=1in]{geometry}
-% \usepackage[margin=0.8in]{geometry}
+\definecolor{ink}{HTML}{18212B}
+\definecolor{muted}{HTML}{3D4E60}
+\definecolor{accent}{HTML}{214B68}
+\definecolor{rulegray}{HTML}{B9C6D0}
 
-\urlstyle{same}
-
-\raggedbottom
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
 \raggedright
-\setlength{\tabcolsep}{0in}
+\newenvironment{resumeitems}{%
+  \begin{list}{\textbullet}{%
+    \setlength{\leftmargin}{1.15em}%
+    \setlength{\labelsep}{0.48em}%
+    \setlength{\labelwidth}{0.67em}%
+    \setlength{\itemsep}{4pt}%
+    \setlength{\topsep}{3pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\partopsep}{0pt}%
+  }%
+}{\end{list}}
 
-% Sections formatting
-\titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
-
-%-------------------------
-% Custom commands
-\newcommand{\resumeItem}[2]{
-\item\small{
-    \textbf{#1}{: #2 \vspace{-2pt}}
-  }
+\newcommand{\resumesection}[1]{%
+  \par\addvspace{12pt}%
+  {\large\bfseries\color{accent}#1}\par
+  \vspace{2pt}%
+  {\color{rulegray}\hrule height 0.45pt}%
+  \vspace{5pt}%
 }
 
-\newcommand{\resumeSubheading}[4]{
-  \vspace{-1pt}
-\item
-  \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
-    \textbf{#1} & #2 \\
-    \textit{\small#3} & \textit{\small #4} \\
-  \end{tabular*}\vspace{-5pt}
+\newcommand{\entry}[2]{%
+  \textbf{#1}\hfill{\small\color{muted}#2}\par
 }
 
-\newcommand{\resumeSubheadingTitleOnly}[1]{
-  \vspace{-1pt}
-\item
-  \textbf{#1}
-  \vspace{-5pt}
-}
-
-\newcommand{\resumeSubSubheading}[2]{
-  \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
-    \textit{\small#1} & \textit{\small #2} \\
-  \end{tabular*}\vspace{-5pt}
-}
-
-\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
-
-\renewcommand{\labelitemii}{$\circ$}
-
-\newcommand{\resumeSubHeadingListStart}{
-\begin{itemize}[leftmargin=*, label={}]}
-    \newcommand{\resumeSubHeadingListEnd}{
-  \end{itemize}}
-\newcommand{\resumeItemListStart}{
-\begin{itemize}}
-    \newcommand{\resumeItemListEnd}{
-  \end{itemize}\vspace{-5pt}}
-
-\newcommand{\resumeDualDegree}[5]{
-  \vspace{-1pt}
-\item
-  \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
-    \textbf{#1} & #2 \\
-    \textit{\small#3} & \textit{\small #4} \\
-    \textit{\small M.S., Computer Science} & \textit{\small June 2024} \\
-  \end{tabular*}\vspace{-5pt}
-}
-
-%-------------------------------------------
-%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\contactsep}{\enspace\textbar\enspace}
 
 \begin{document}
+\color{ink}
 
-%----------HEADING-----------------
-% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-%   \textbf{\Large Changyu Gao} & Email : \href{mailto:changyu.gao@wisc.edu}{changyu.gao@wisc.edu}\\
-%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1 (608) 949-4659\\
-% \end{tabular*}
+{\fontsize{33}{36}\selectfont\bfseries Changyu Gao}\par
+\vspace{3pt}
+{\large\color{accent} Applied Scientist \textbar\ LLM Post-Training \& Evaluation}\par
+\vspace{5pt}
+{\small
+  \href{mailto:ustcgcy@gmail.com}{ustcgcy@gmail.com}\contactsep
+  \href{https://cyugao.github.io/}{cyugao.github.io}\contactsep
+  \href{https://github.com/cyugao}{github.com/cyugao}\contactsep
+  \href{https://www.linkedin.com/in/changyu-gao}{linkedin.com/in/changyu-gao}\par
+}
 
-\begin{center}
-  \textbf{\Huge Changyu Gao}
-  \begin{center}
-    \begin{tabular}{c}
-      \href{mailto:ustcgcy@gmail.com}{Email:ustcgcy@gmail.com} \\
-      \faGithub \, \href{https://github.com/cyugao}{cyugao} \, \faLinkedin \, \href{https://www.linkedin.com/in/changyu-gao}{in/changyu-gao}
-    \end{tabular}
-  \end{center}
-\end{center}
+\resumesection{Experience}
 
-%-----------EDUCATION-----------------
-\section{Education}
-\resumeSubHeadingListStart
-\resumeDualDegree
-{University of Wisconsin--Madison}{Madison, WI}
-{Ph.D., Industrial Engineering, Optimization Track}{Aug 2025}
-{}
-\resumeSubheading
-{University of Science and Technology of China}{Hefei, China}
-{B.S., Mathematics and Applied Mathematics \emph{(Outstanding Graduate)}}{June 2019}
-\resumeSubHeadingListEnd
+{\large\bfseries Amazon} \textbar\ Applied Scientist\par
+\vspace{3pt}
+\entry{LLM Post-Training}{Aug 2026 -- Present}
+\begin{resumeitems}
+  \item Lead supervised fine-tuning research on how large language models acquire domain knowledge and retain general capabilities.
+  \item Build synthetic training data pipelines and run distributed GPU experiments to compare data mixtures and fine-tuning strategies.
+  \item Design reproducible evaluations for factual recall and tool use using held-out questions, paired experiments, and data leakage checks.
+  \item Build step-level verifiers for agent traces and measure agreement with LLM-based judges.
+\end{resumeitems}
 
-%-----------EXPERIENCE-----------------
-\section{Work Experience}
-\resumeSubHeadingListStart
+\vspace{3pt}
+\entry{Customer Service ML}{Aug 2025 -- Aug 2026}
+\begin{resumeitems}
+  \item Built classification models for customer service workflows. Led migration of production model pipelines and added integration tests and linting.
+\end{resumeitems}
 
-% --------Multiple Positions Heading------------
+\vspace{4pt}
+\entry{Meta \textbar\ Research Scientist Intern, FAIR / Reality Labs}{Sep 2022 -- Jan 2023}
+\begin{resumeitems}
+  \item Developed adaptive training algorithms and a framework for analyzing transformer gradient statistics. Fixed gradient accumulation issues in FairScale.
+\end{resumeitems}
 
-\resumeSubheading {Applied Scientist, Amazon}{Seattle, WA}
-{Team: \textup{\textbf{Customer Services}}}{Aug 2025 -- Present}
-\resumeItemListStart
-% \vspace{0.5em}
-\resumeItem{Infrastructure Modernization}{Owned the full migration of model pipelines. Established rigorous engineering standards by implementing integration testing and linting to ensure production stability.}
-\resumeItem{Automated Defect Root Cause Classification}{Combined LLM-based classification with time-series ML models to improve detection of a key defect category by 5$\times$. Led experimentation, benchmarking, and stakeholder communication to drive productionization.}
-% \resumeItem{Developing automated root cause identification models for customer service issues to improve resolution efficiency and customer satisfaction.}{
+\vspace{4pt}
+\entry{Amazon \textbar\ Applied Scientist Intern}{May 2021 -- Aug 2021}
+\begin{resumeitems}
+  \item Fine-tuned semantic search models in TensorFlow to detect and escalate customer experience inconsistencies.
+\end{resumeitems}
 
-% }
-    
-\resumeItemListEnd
+\resumesection{Education}
 
-\resumeSubheading {Research Scientist Intern, Meta}{Menlo Park, CA}
-{Team: \textup{\textbf{Meta AI Research (FAIR) -- Reality Labs}}}{Sep 2022 -- Jan 2023}
-\resumeItemListStart
-\resumeItem{Adaptive Training for Transformer-based Models}{Developed adaptive training algorithms and a gradient statistics framework, improving transformer training efficiency. Contributed to Meta's FairScale library by resolving critical gradient accumulation issues.}
-\resumeItemListEnd
+\entry{University of Wisconsin--Madison}{}
+Ph.D., Industrial Engineering (Optimization) \hfill {\small\color{muted}Aug 2025}\par
+M.S., Computer Science \hfill {\small\color{muted}Jun 2024}\par
+{\small Doctoral research with Stephen J. Wright on optimal rates for robust stochastic optimization and communication-efficient private federated learning.}\par
+\vspace{4pt}
+\entry{University of Science and Technology of China}{Jun 2019}
+B.S., Mathematics and Applied Mathematics (Outstanding Graduate)\par
 
-\resumeSubheading {Applied Scientist Intern, Amazon}{Seattle, WA}
-{Team: \textup{\textbf{Delivery Experience (DEX) -- AI}}}{May 2021 -- Aug 2021}
-\resumeItemListStart
-\resumeItem{Semantic Search for Inconsistency Mining}{Built and fine-tuned semantic search models (TensorFlow) to detect and escalate critical customer experience inconsistencies.}
-\resumeItemListEnd
+\resumesection{Selected Publications}
 
-% \resumeSubheading
-% {Research Assistant, University of Science and Technology of China}{Hefei, China}
-% {Advisor: \textup{\textbf{Liansheng Zhuang}}}{Mar 2019 -- May 2019}
-% \resumeItemListStart
-% \resumeItem{Complex-valued Neural Network}
-% {Surveyed various types of complex-valued neural networks. Implemented Associative LSTM in Keras. Validated its performance with experiments.}
-% \resumeItemListEnd
+\href{https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FORC.2025.9}{Optimal Rates for Robust Stochastic Convex Optimization}
+\enspace{\small\color{muted}FORC 2025, first author}\par
+\vspace{3pt}
+\href{https://proceedings.mlr.press/v235/gao24i.html}{Private Heterogeneous Federated Learning Without a Trusted Server Revisited: Error-Optimal and Communication-Efficient Algorithms for Convex Losses}
+\enspace{\small\color{muted}ICML 2024, first author}\par
+{\small Poster Award, Midwest Machine Learning Symposium 2024}\par
+\vspace{3pt}
+\href{https://proceedings.mlr.press/v235/dickens24a.html}{Convex and Bilevel Optimization for Neural-Symbolic Inference and Learning}
+\enspace{\small\color{muted}ICML 2024}\par
 
-\resumeSubHeadingListEnd
+\resumesection{Technical Skills}
 
-\section{Research Experience}
-\textit{Advisor:} \textup{\textbf{Prof. Stephen Wright}}
-
-Summary: Design and analysis of optimization algorithms for machine learning applications.
-
-\resumeSubHeadingListStart
-\resumeSubItem{Robust Stochastic Convex Optimization}
-{Developed novel algorithms with robustness guarantees, achieving the first optimal-rate results and significantly improving sample complexity over existing methods.}
-\resumeSubItem{Private Federated Learning}
-{Designed a communication-efficient federated learning algorithm with privacy guarantees for heterogeneous data, achieving optimal population excess risk bounds that surpass previous state-of-the-art methods.}
-\resumeSubItem{Differentially Private Optimization}
-{Innovated differentially private algorithms for finding approximate second-order stationary points, implementing adaptive line search and mini-batching strategies in PyTorch to demonstrate empirical effectiveness.}
-\resumeSubItem{Optimization Methods for Probabilistic Soft Logic}
-{Implemented and tested HOGWILD! and Frank-Wolfe methods for the PSL framework in Java, executing inference experiments on real-world datasets and proving theoretical guarantees for a novel bilevel formulation.}
-\resumeSubHeadingListEnd
-
-%-----------PROJECTS-----------------
-% \section{Selected Projects}
-% \resumeSubHeadingListStart
-% \resumeSubItem{Distribution System Optimization}
-% {Modeling of two-stage optimization of the distribution system. Implemented in GAMS and Python. Data is collected and cleaned using BeautifulSoup and Pandas.}
-% \resumeSubItem{Knapsack Problem}
-% {Implemented various algorithms to solve the problem: depth first search, best first search and dynamic programming. Implemented branch and bound method to prune the search space.}
-% % \resumeSubItem{Stock Info Visualization with Dash}
-% % {Interactive visualization of stock historical information using Dash Framework. Wrote the data storage and update logic with callback functions.}
-% \resumeSubHeadingListEnd
-
-% --------SKILLS------------
-\section{Technical Skills \& Interests}
-\resumeSubHeadingListStart
-\resumeSubItem{Languages}{Proficient: Python, SQL. Familiar: R, C, C++, Java, OCaml}
-\resumeSubItem{Frameworks}{PyTorch, TensorFlow, JAX, Pandas, NumPy, SciPy}
-\vspace{2pt}
-\resumeSubItem{Interests}{Music, guitar, hiking, learning languages, reading, technology trends.}
-\resumeSubItem{Human Languages}{Chinese (native), English (fluent), French (intermediate B2/C1), Spanish (basic).}
-\resumeSubHeadingListEnd
-
-% --------PUBLICATIONS------------
-\section{Publications}
-
-\begin{itemize}[leftmargin=*, label={}]
-  \item \textbf{Changyu Gao}, Andrew Lowy, Xingyu Zhou, Stephen J. Wright. Optimal Rates for Robust Stochastic Convex Optimization, to appear in the 6th annual Symposium on Foundations of Responsible Computing (\textbf{FORC 2025}).
-
-  \item
-    \textbf{Changyu Gao}, Andrew Lowy, Xingyu Zhou, Stephen J. Wright. Private Heterogeneous Federated Learning Without a Trusted Server Revisited: Error-Optimal and Communication-Efficient Algorithms for Convex Losses, Proceedings of the 41st International Conference on Machine Learning (\textbf{ICML 2024}), Vienna, Austria. PMLR 235, 2024. [\textbf{Poster Award}, Midwest ML Symposium 2024]
-
-  \item
-    Charles Andrew Dickens, \textbf{Changyu Gao}, Connor Pryor, Stephen J. Wright, Lise Getoor.
-    Convex and Bilevel Optimization for Neuro-Symbolic Inference and Learning, Proceedings of the 41st International Conference on Machine Learning (\textbf{ICML 2024}), Vienna, Austria. PMLR 235, 2024.
-
-  \item \textbf{Changyu Gao} and Stephen J. Wright. Differentially Private Optimization for Smooth Nonconvex ERM,
-    \href{https://arxiv.org/abs/2302.04972}{arXiv preprint} arXiv:2302.04972 (2023). [Theory and Practice of Differential Privacy 2023 Poster]
-  
-%   \item Charles Andrew Dickens, Connor Pryor, \textbf{Changyu Gao}, Alon Albalak, Eriq Augustine, William Wang, Stephen J. Wright, and Lise Getoor. A mathematical framework, a taxonomy of modeling paradigms, and a suite of learning techniques for neural-symbolic systems, arXiv preprint arXiv:2407.09693 (2024).
-\end{itemize}
+Python, PyTorch, JAX, TensorFlow, SQL, distributed GPU training, Kubernetes
 
 \end{document}

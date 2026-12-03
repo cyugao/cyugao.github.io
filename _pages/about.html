@@ -1,0 +1,32 @@
+---
+layout: research
+permalink: /
+title: "LLM Post-Training & Evaluation"
+excerpt: "Changyu Gao is an Applied Scientist at Amazon working on LLM post-training and evaluation, with a research background in optimization."
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+<section class="intro" aria-labelledby="intro-title">
+  <div class="intro__heading">
+    <h1 id="intro-title">{{ site.name }}</h1>
+    <p class="intro__role">Applied Scientist · LLM Post-Training &amp; Evaluation</p>
+  </div>
+  <img class="intro__portrait" src="{{ '/images/photo.jpeg' | relative_url }}" alt="" width="800" height="800">
+  <p class="intro__bio">I work on LLM post-training and evaluation at Amazon, with a focus on synthetic data, factual recall, and tool use. My Ph.D. research at the University of Wisconsin–Madison focused on optimization for machine learning.</p>
+  <div class="intro__links">
+    <a class="resume-link" href="{{ '/resume/resume.pdf' | relative_url }}">Résumé <span class="resume-link__format">(PDF)</span></a>
+    <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+    <a href="mailto:{{ site.author.email }}">Email</a>
+  </div>
+</section>
+
+<section class="selected-research" aria-labelledby="research-title">
+  <div class="section-heading">
+    <h2 id="research-title">Selected research</h2>
+    <a class="section-link" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+  </div>
+  {% assign selected = site.data.research | where: 'featured', true %}
+  {% include research-papers.html papers=selected heading='h3' %}
+</section>
